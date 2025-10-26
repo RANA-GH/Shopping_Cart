@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirana's Fruit Stand</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Kirana's Fruit Stand</h1>
+    </header>
+
+    <main class="main-content">
+      <section class="products-section">
+        <h2>Products</h2>
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <img 
+                src="images/cherry.jpg" 
+                alt="Fresh cherries"
+                onerror="this.src='https://dummyimage.com/200x200/a8e6cf/333333?text=Cherries'"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <h3>Carton of Cherries</h3>
+            <p class="price">price: $4</p>
+            <button class="add-to-cart-btn" data-product="cherries" data-price="4">ADD TO CART</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img 
+                src="images/strawberry.jpg" 
+                alt="Fresh strawberry"
+                onerror="this.src='https://dummyimage.com/200x200/f4e4a1/333333?text=Strawberry'"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <h3>Carton of Strawberries</h3>
+            <p class="price">price: $5</p>
+            <button class="add-to-cart-btn" data-product="strawberries" data-price="5">ADD TO CART</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img 
+                src="images/orange.jpg" 
+                alt="Fresh orange"
+                onerror="this.src='https://dummyimage.com/200x200/87ceeb/333333?text=Orange'"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+            <h3>Bag of Oranges</h3>
+            <p class="price">price: $10</p>
+            <button class="add-to-cart-btn" data-product="oranges" data-price="10">ADD TO CART</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="checkout-section">
+        <div class="checkout-card">
+          <h2>Checkout</h2>
+          <p class="cart-total">Cart Total: <span id="cart-total">$0</span></p>
+          
+          <div class="cash-input-section">
+            <label for="cash-received">Enter Cash Received: $</label>
+            <div class="input-group">
+              <input type="number" id="cash-received" value="0" min="0" step="0.01">
+              <button id="submit-btn">SUBMIT</button>
+            </div>
+          </div>
+
+          <div class="receipt" id="receipt" style="display: none;">
+  <h3>Receipt</h3>
+  <div class="receipt-line">Cash Received: <span id="receipt-cash">$0</span></div>
+  <div class="receipt-line">Remaining Balance: <span id="remaining-balance">$0</span></div>
+  <div class="receipt-message" id="receipt-message" style="display: none;">Please pay additional amount.</div>
+  <div class="receipt-line">Cash Received: <span id="final-cash">$0</span></div>
+  <div class="receipt-line">Cash Returned: <span id="cash-returned">$0</span></div>
+  <div class="thank-you" id="thank-you" style="display: none;">Thank you!</div>
+</div>
+        </div>
+      </aside>
+    </main>
+
+    <section class="cart-section">
+      <h2>Your Shopping Cart</h2>
+      <div class="cart-grid">
+        <!-- Cart items will appear here when added -->
+        <div class="cart-item" style="display: none;">
+          <h3>Carton of Cherries</h3>
+          <p class="item-price">price: $4</p>
+          <p class="item-quantity">quantity: <span class="quantity-value">0</span></p>
+          <p class="item-total">total: $0</p>
+          <div class="quantity-controls">
+            <button class="quantity-btn minus" data-product="cherries">-</button>
+            <button class="quantity-btn plus" data-product="cherries">+</button>
+            <button class="remove-btn" data-product="cherries">REMOVE</button>
+          </div>
+        </div>
+
+        <div class="cart-item" style="display: none;">
+          <h3>Carton of Strawberries</h3>
+          <p class="item-price">price: $5</p>
+          <p class="item-quantity">quantity: <span class="quantity-value">0</span></p>
+          <p class="item-total">total: $0</p>
+          <div class="quantity-controls">
+            <button class="quantity-btn minus" data-product="strawberries">-</button>
+            <button class="quantity-btn plus" data-product="strawberries">+</button>
+            <button class="remove-btn" data-product="strawberries">REMOVE</button>
+          </div>
+        </div>
+
+        <div class="cart-item" style="display: none;">
+          <h3>Bag of Oranges</h3>
+          <p class="item-price">price: $10</p>
+          <p class="item-quantity">quantity: <span class="quantity-value">0</span></p>
+          <p class="item-total">total: $0</p>
+          <div class="quantity-controls">
+            <button class="quantity-btn minus" data-product="oranges">-</button>
+            <button class="quantity-btn plus" data-product="oranges">+</button>
+            <button class="remove-btn" data-product="oranges">REMOVE</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
